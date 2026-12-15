@@ -45,6 +45,8 @@
     "node_modules/",
     "*.generated.ts",
     "coverage",
+    "src/lambda/kms-policy-updater-function.ts",
+    "src/lambda/s3-bucket-policy-updater-function.ts",
     "!.projenrc.js"
   ],
   "rules": {
